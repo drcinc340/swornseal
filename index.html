@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SwornSeal — 24/7 Michigan Mobile Notary, Construction Signings &amp; Apostille Dispatch</title>
-  <meta name="description" content="SwornSeal provides 24/7 mobile notary dispatch across Oakland, Wayne, Macomb &amp; Washtenaw Counties, construction lien-waiver retainers, Michigan apostille courier service, and real estate/RON closings." />
+  <title>SwornSeal — 24/7 Michigan Mobile Notary, Construction Signings &amp; Apostille Express</title>
+  <meta name="description" content="SwornSeal dispatches commissioned Michigan notaries across Oakland, Wayne, Macomb &amp; Washtenaw Counties for 24/7 emergency &amp; hospital signings, construction lien waivers, Michigan Apostilles, and title closings." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
@@ -15,7 +15,7 @@
   <!-- Sticky Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="SwornSeal Home">
+      <a href="index.html" class="brand" aria-label="SwornSeal Home">
         <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <circle cx="32" cy="32" r="29" stroke="#D4A853" stroke-width="2.5" fill="#111B2E" />
           <path d="M32 11L48 18V31C48 41.5 41.1 50.3 32 53C22.9 50.3 16 41.5 16 31V18L32 11Z" stroke="#D4A853" stroke-width="2.2" fill="#0B1220" />
@@ -23,168 +23,248 @@
         </svg>
         <div class="brand-text">
           <strong data-cfg="BRAND_NAME">SwornSeal</strong>
-          <span>Michigan Notary Dispatch</span>
+          <span>Michigan Signing &amp; Notary</span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="#verticals">Services</a>
-        <a href="#quote">Instant Quote</a>
-        <a href="#contractors">Contractors</a>
-        <a href="#faq">FAQ</a>
+        <a href="index.html">Home</a>
+        <a href="contractors.html">Contractors</a>
+        <a href="closings.html">Closings</a>
+        <a href="apostille.html">Apostille</a>
+        <a href="emergency.html">24/7 &amp; Hospitals</a>
+        <a href="credentials.html">Credentials &amp; Fees</a>
       </nav>
 
-      <a class="nav-cta" href="tel:+12489961874" data-tel-link>
-        Call / Text <span data-cfg="PHONE_DISPLAY">(248) 996-1874</span>
-      </a>
+      <div class="nav-actions">
+        <a class="nav-cta" href="tel:+12489961874" data-tel-link>
+          Call / Text <span data-cfg="PHONE_DISPLAY">(248) 996-1874</span>
+        </a>
+        <button id="navToggle" class="nav-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="contractors.html">SwornSeal Build — Contractors &amp; Draws</a>
+      <a href="closings.html">SwornSeal Closings — Title &amp; Real Estate</a>
+      <a href="apostille.html">SwornSeal Apostille — Lansing Express</a>
+      <a href="emergency.html">SwornSeal 24/7 — Hospitals &amp; Emergency</a>
+      <a href="credentials.html">Verified Credentials &amp; Fee Schedule</a>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section id="top" class="hero">
+  <!-- Editorial Hero -->
+  <section class="hero">
     <div class="container hero-grid">
       <div>
         <div class="eyebrow">Southfield HQ • Oakland, Wayne, Macomb &amp; Washtenaw</div>
         <h1>24/7 Michigan Mobile Notary, <em>Construction Signings</em> &amp; Apostille Dispatch</h1>
         <p class="hero-sub">
-          Fast, state-compliant notarization dispatched directly to your jobsite, hospital room, title office, or attorney conference table — or walk in by appointment at our Southfield headquarters.
+          Fast, state-compliant notarization dispatched directly to your jobsite, hospital room, title office, or attorney conference table — or by appointment at our central I-696 Southfield headquarters.
         </p>
         <div class="hero-actions">
-          <a href="#quote" class="btn btn-gold">Get Instant Fee Quote &amp; Dispatch</a>
-          <a href="tel:+12489961874" class="btn btn-outline-light" data-tel-link>Call Now: <span data-cfg="PHONE_DISPLAY">(248) 996-1874</span></a>
+          <a href="#quote" class="btn btn-gold">Calculate Fee &amp; Book Online</a>
+          <a href="tel:+12489961874" class="btn btn-outline-light" data-tel-link>Dispatch Line: <span data-cfg="PHONE_DISPLAY">(248) 996-1874</span></a>
         </div>
         <div class="trust-pills">
           <span><strong>✓</strong> Commissioned MI Notary</span>
-          <span><strong>✓</strong> $10,000 Surety Bonded</span>
-          <span><strong>✓</strong> Transparent MCL 55.285 Pricing</span>
-          <span><strong>✓</strong> Same-Day &amp; After-Hours</span>
+          <span><strong>✓</strong> $10,000 Bond &amp; E&amp;O</span>
+          <span><strong>✓</strong> Upfront MCL 55.285 Pricing</span>
+          <span><strong>✓</strong> Nights, Weekends &amp; Hospitals</span>
         </div>
       </div>
 
-      <aside class="hero-card" aria-label="Official Credentials">
-        <h2>Verified Michigan Credentials</h2>
+      <aside class="hero-card" aria-label="Verified Credentials">
+        <h2>Verified Michigan Dispatch Desk</h2>
         <ul class="credential-list">
           <li>
-            <span class="lbl">Commissioned Notary</span>
+            <span class="lbl">Lead Commissioned Notary</span>
             <span class="val" data-cfg="NOTARY_NAME">Adriano Vagnini</span>
           </li>
           <li>
-            <span class="lbl">Commission</span>
-            <span class="val">Wayne County • Statewide MI</span>
+            <span class="lbl">Authority</span>
+            <span class="val">Wayne County • All 83 MI Counties</span>
           </li>
           <li>
             <span class="lbl">Commission Valid Through</span>
             <span class="val" data-cfg="COMMISSION_EXPIRES">07/27/2033</span>
           </li>
           <li>
-            <span class="lbl">Surety Bond &amp; E&amp;O</span>
-            <span class="val">$10,000 Coverage</span>
+            <span class="lbl">Surety Bond #19104503</span>
+            <span class="val">$10,000 Bonded + E&amp;O</span>
           </li>
           <li>
-            <span class="lbl">Southfield Dispatch Hub</span>
+            <span class="lbl">Southfield Hub</span>
             <span class="val">29610 Southfield Rd, Ste 101</span>
           </li>
           <li>
-            <span class="lbl">Direct Dispatch Line</span>
+            <span class="lbl">Direct Dispatch</span>
             <span class="val" data-cfg="PHONE_DISPLAY">(248) 996-1874</span>
           </li>
         </ul>
+        <a href="credentials.html" class="hero-card-link">Verify Commission &amp; Fee Schedule →</a>
       </aside>
     </div>
   </section>
 
-  <!-- 4 Core Verticals -->
+  <!-- Institutional Trust Strip -->
+  <section class="trust-bar">
+    <div class="container trust-metrics">
+      <div class="metric">
+        <strong>4 Counties</strong>
+        <span>Oakland, Wayne, Macomb &amp; Washtenaw</span>
+      </div>
+      <div class="metric">
+        <strong>$10 / Act Cap</strong>
+        <span>Strict MCL 55.285 Statutory Compliance</span>
+      </div>
+      <div class="metric">
+        <strong>24/7 Dispatch</strong>
+        <span>Same-Day, Evenings, Weekends &amp; Bedside</span>
+      </div>
+      <div class="metric">
+        <strong>Dual-Tray + Scan</strong>
+        <span>Instant PDF Scanbacks &amp; Carrier Drop-Offs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Specialized Verticals -->
   <section id="verticals" class="section">
     <div class="container">
       <div class="section-header">
-        <div class="section-kicker">One Umbrella Brand • Four Specialized Services</div>
-        <h2>Built for Deadlines Banks &amp; UPS Stores Miss</h2>
-        <p>Under Michigan law (MCL 55.285), every notarial act is capped at $10. Mobile travel, after-hours dispatch, printing, and Lansing courier services are itemized clearly upfront.</p>
+        <div class="section-kicker">One Umbrella Brand • Four Specialized Divisions</div>
+        <h2>Precision Signing Operations Built for Deadlines</h2>
+        <p>Banks and retail shipping counters close at 5 PM. SwornSeal operates when your draw wire, closing table, hospital discharge, or international filing cannot wait.</p>
       </div>
 
       <div class="verticals-grid">
         <article class="vertical-card featured">
           <div>
             <span class="v-badge">SwornSeal 24/7</span>
-            <h3>Emergency, Hospital &amp; After-Hours Mobile</h3>
-            <div class="v-price">$10 / notarial act + $95–$175 urgent mobile dispatch</div>
-            <p>Evening, weekend, and urgent bedside signings across Metro Detroit hospitals, rehab centers, correctional facilities, and DTW airport departures.</p>
+            <h3>Hospital Bedside, Estate &amp; After-Hours</h3>
+            <div class="v-price">$10 / act + $95–$175 urgent mobile dispatch</div>
+            <p>Compassionate evening, weekend, and emergency dispatch to hospitals, senior living communities, correctional facilities, and DTW departures.</p>
             <ul class="v-list">
-              <li>Ascension Providence Southfield &amp; Corewell Health Royal Oak</li>
-              <li>Henry Ford Health, DMC &amp; St. Joseph Mercy facilities</li>
-              <li>Medical POAs, Healthcare Directives, Living Wills &amp; Minor Travel Consents</li>
-              <li>Optional impartial witness available (+$35 when requested)</li>
+              <li>Ascension Providence Southfield (5 mins away) &amp; Corewell Royal Oak</li>
+              <li>Medical POAs, Patient Advocate Designations &amp; Living Wills</li>
+              <li>Optional impartial witness supplied (+$35 when staff cannot sign)</li>
             </ul>
           </div>
-          <a href="#quote" class="v-cta-link" onclick="selectVertical('emergency_247')">Book 24/7 Dispatch →</a>
+          <div class="v-links-row">
+            <a href="emergency.html" class="v-cta-link">Explore 24/7 &amp; Hospitals →</a>
+            <a href="#quote" class="v-cta-link" onclick="selectVertical('emergency_247')">Quote Now</a>
+          </div>
         </article>
 
         <article class="vertical-card featured">
           <div>
             <span class="v-badge">SwornSeal Build</span>
             <h3>Contractor Draw &amp; Lien-Waiver Dispatch</h3>
-            <div class="v-price">$10 / notarial act + $75–$125 dispatch (or $299/mo retainer)</div>
-            <p>Built for general contractors, trades, and remodelers racing Friday title &amp; bank draw cutoffs. Stop losing draw funding over missing notarized paperwork.</p>
+            <div class="v-price">$10 / act + $75–$125 dispatch (or $299/mo retainer)</div>
+            <p>Dedicated mobile signings for general contractors, trades, and commercial builders racing Thursday and Friday lender draw deadlines.</p>
             <ul class="v-list">
-              <li>Michigan Sworn Statements &amp; Partial / Full Unconditional Lien Waivers</li>
-              <li>Notices of Commencement, Escrow Disbursements &amp; Owner Authorizations</li>
-              <li>Same-day pickup/notarization at your office or active jobsite</li>
-              <li>Monthly priority retainers available for high-volume builders</li>
+              <li>Michigan Sworn Statements (MCL 570.1110) &amp; Unconditional Lien Waivers</li>
+              <li>Same-day trailer/office arrival + immediate PDF scanback to title</li>
+              <li>$299/mo Priority Builder Retainer locks Friday funding priority</li>
             </ul>
           </div>
-          <a href="#quote" class="v-cta-link" onclick="selectVertical('contractor_build')">Schedule Draw Signing →</a>
+          <div class="v-links-row">
+            <a href="contractors.html" class="v-cta-link">Explore Contractor Retainers →</a>
+            <a href="#quote" class="v-cta-link" onclick="selectVertical('contractor_build')">Quote Now</a>
+          </div>
+        </article>
+
+        <article class="vertical-card">
+          <div>
+            <span class="v-badge">SwornSeal Closings</span>
+            <h3>Title, Real Estate, Investor Closings &amp; RON</h3>
+            <div class="v-price">$10 / act + $125–$225 closing &amp; courier facilitation</div>
+            <p>Reliable mobile closing execution from the central Southfield I-696 corridor for title agencies, mortgage lenders, wholesalers, and investors.</p>
+            <ul class="v-list">
+              <li>HELOCs, Refinances, Cash Purchases, Seller Packages &amp; Quitclaim Deeds</li>
+              <li>Dual-tray laser printing, scanbacks &amp; same-day FedEx/UPS drop</li>
+              <li>Michigan Remote Online Notarization (RON) for out-of-state signers</li>
+            </ul>
+          </div>
+          <div class="v-links-row">
+            <a href="closings.html" class="v-cta-link">Explore Title &amp; Closings →</a>
+            <a href="#quote" class="v-cta-link" onclick="selectVertical('closings')">Quote Now</a>
+          </div>
         </article>
 
         <article class="vertical-card">
           <div>
             <span class="v-badge">SwornSeal Apostille</span>
             <h3>Michigan Apostille Prep &amp; Lansing Express</h3>
-            <div class="v-price">$10 / notarial act + $195–$395 concierge courier &amp; filing</div>
-            <p>Stress-free document authentication for international real estate, dual citizenship, overseas marriages, powers of attorney, and corporate filings.</p>
+            <div class="v-price">$10 / act + $195–$395 Great Seal courier &amp; filing</div>
+            <p>End-to-end notarization compliance checks and direct Lansing Office of the Great Seal filing for international personal and corporate records.</p>
             <ul class="v-list">
-              <li>Compliant Michigan notarization + document readiness audit</li>
-              <li>State fees &amp; Office of the Great Seal (Lansing) submission handled</li>
-              <li>Ideal for immigration attorneys, expats, families &amp; corporate counsel</li>
-              <li>Tracked return delivery straight to your home or Southfield pickup</li>
+              <li>POAs for overseas property, vital records, diplomas &amp; corporate resolutions</li>
+              <li>State processing &amp; courier logistics handled without guesswork</li>
+              <li>Ideal for immigration attorneys, expats &amp; cross-border families</li>
             </ul>
           </div>
-          <a href="#quote" class="v-cta-link" onclick="selectVertical('apostille')">Request Apostille Filing →</a>
-        </article>
-
-        <article class="vertical-card">
-          <div>
-            <span class="v-badge">SwornSeal Closings</span>
-            <h3>Real Estate, Title, Investor Closings &amp; RON</h3>
-            <div class="v-price">$10 / notarial act + $125–$225 closing &amp; courier facilitation</div>
-            <p>Precision signings from our central Southfield I-696 corridor for title companies, cash real estate investors, wholesalers, and mortgage brokers.</p>
-            <ul class="v-list">
-              <li>HELOCs, Refinances, Seller Packages, Cash Closings &amp; Quitclaim Deeds</li>
-              <li>Dual-tray laser printing &amp; immediate same-day FedEx/UPS drop-off</li>
-              <li>Fast scanbacks delivered before wire funding deadlines</li>
-              <li>Remote Online Notarization (RON) available for out-of-state signers</li>
-            </ul>
+          <div class="v-links-row">
+            <a href="apostille.html" class="v-cta-link">Explore Apostille Express →</a>
+            <a href="#quote" class="v-cta-link" onclick="selectVertical('apostille')">Quote Now</a>
           </div>
-          <a href="#quote" class="v-cta-link" onclick="selectVertical('closings')">Book Closing Agent →</a>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Quote & Dispatch Calculator -->
-  <section id="quote" class="section" style="background:#eef2f7;">
+  <!-- 3-Step Dispatch Flow -->
+  <section class="section section-muted" style="padding: 52px 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 30px;">
+        <div class="section-kicker">How Dispatch Works</div>
+        <h2>Confirmed Upfront Pricing in 3 Steps</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Lock Your Itemized Quote</h3>
+          <p>Use the calculator below to see the exact statutory $10/act notarial fee alongside transparent travel or courier charges before we dispatch.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Submit Online or Text (248) 996-1874</h3>
+          <p>Send your location, preferred time, and document type. Confirm valid photo IDs and signer readiness so zero trips get wasted.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Sign, Stamp &amp; Instant Scanback</h3>
+          <p>We execute cleanly in person (recording acting county per MCL 55.287), provide itemized receipts, and email scanbacks if needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quote & Online Dispatch Booking -->
+  <section id="quote" class="section">
     <div class="container">
       <div class="section-header">
         <div class="section-kicker">Instant Michigan Quote &amp; Booking</div>
-        <h2>Calculate Your Exact Fee Before We Roll</h2>
-        <p>Every dispatch separates Michigan's $10/act statutory notarial fee from agreed travel, urgency, or courier service charges in full compliance with MCL 55.285.</p>
+        <h2>Calculate Your Fee &amp; Submit a Dispatch Request</h2>
+        <p>Every dispatch separates Michigan's $10/act statutory cap (MCL 55.285) from separate agreed mobile travel, priority rush, or courier fees prior to travel.</p>
       </div>
 
       <div class="calc-layout">
-        <form id="quoteForm" class="calc-panel" onsubmit="return false;">
+        <form id="onlineBookingForm" class="calc-panel" action="https://formsubmit.co/swornseal@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New SwornSeal Quote & Dispatch Request" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" id="hiddenQuoteSummary" name="Itemized_Quote_Summary" value="" />
+          <input type="hidden" id="formClientName" name="Client_Or_Company" value="" />
+          <input type="hidden" id="formClientPhone" name="Callback_Phone" value="" />
+          <input type="hidden" id="formLocation" name="Signing_Location_And_Docs" value="" />
+
           <div class="form-grid">
             <div class="form-group full">
-              <label for="serviceVertical">Service Type *</label>
-              <select id="serviceVertical">
+              <label for="serviceVertical">Service Division *</label>
+              <select id="serviceVertical" name="Service_Division">
                 <option value="emergency_247">SwornSeal 24/7 — Mobile / Hospital / Emergency Notarization</option>
                 <option value="contractor_build">SwornSeal Build — Contractor Sworn Statement / Lien Waiver</option>
                 <option value="apostille">SwornSeal Apostille — Michigan Great Seal Filing &amp; Courier (+$195)</option>
@@ -195,7 +275,7 @@
 
             <div class="form-group">
               <label for="serviceZone">County / Travel Zone *</label>
-              <select id="serviceZone">
+              <select id="serviceZone" name="County_Zone">
                 <option value="southfield_office">Southfield Office (By Appointment — $0 Travel)</option>
                 <option value="oakland" selected>Oakland County Mobile Dispatch ($55 Travel)</option>
                 <option value="wayne">Wayne County Mobile Dispatch ($65 Travel)</option>
@@ -205,13 +285,13 @@
             </div>
 
             <div class="form-group">
-              <label for="actCount">Number of Notarial Acts ($10 max/act) *</label>
-              <input id="actCount" type="number" min="1" max="25" value="1" />
+              <label for="actCount">Notarial Acts ($10 max/act) *</label>
+              <input id="actCount" name="Notarial_Acts" type="number" min="1" max="25" value="1" />
             </div>
 
             <div class="form-group full">
               <label for="timingTier">Timing &amp; Priority *</label>
-              <select id="timingTier">
+              <select id="timingTier" name="Timing_Priority">
                 <option value="standard">Standard Daytime (Mon–Fri, 8:30 AM – 5:30 PM) — +$0</option>
                 <option value="rush">Same-Day Priority Rush (Within 2 Hours) — +$35</option>
                 <option value="afterhours">After-Hours / Weekend / Hospital Bedside — +$65</option>
@@ -220,28 +300,33 @@
 
             <div class="addon-box">
               <label class="check-inline">
-                <input type="checkbox" id="addonWitness" />
+                <input type="checkbox" id="addonWitness" name="Add_Witness" value="Yes (+$35)" />
                 Supply Impartial Witness (+$35)
               </label>
               <label class="check-inline">
-                <input type="checkbox" id="addonPrint" />
+                <input type="checkbox" id="addonPrint" name="Add_Print_Scanback" value="Yes (+$25)" />
                 Print &amp; Same-Day Scanback / Drop-Off (+$25)
               </label>
             </div>
 
             <div class="form-group">
-              <label for="clientName">Your Name / Company</label>
-              <input id="clientName" type="text" placeholder="e.g., Jane Doe / ABC Title" />
+              <label for="clientName">Your Name / Company *</label>
+              <input id="clientName" type="text" required placeholder="e.g., Jane Doe / Summit Title" />
             </div>
 
             <div class="form-group">
-              <label for="clientPhone">Callback Phone</label>
-              <input id="clientPhone" type="tel" placeholder="(248) 555-0199" />
+              <label for="clientPhone">Callback Phone *</label>
+              <input id="clientPhone" type="tel" required placeholder="(248) 555-0199" />
             </div>
 
             <div class="form-group full">
-              <label for="meetingAddress">Signing Location &amp; Document Description</label>
-              <input id="meetingAddress" type="text" placeholder="e.g., Corewell Royal Oak Room 412 — Medical POA, today at 7 PM" />
+              <label for="clientEmailOpt">Reply Email (for confirmation &amp; receipt)</label>
+              <input id="clientEmailOpt" name="Reply_Email" type="email" placeholder="you@company.com" />
+            </div>
+
+            <div class="form-group full">
+              <label for="meetingAddress">Signing Location &amp; Document Description *</label>
+              <input id="meetingAddress" type="text" required placeholder="e.g., Corewell Royal Oak Room 412 — Medical POA, today at 7 PM" />
             </div>
 
             <div class="consent-box">
@@ -249,6 +334,10 @@
                 <input type="checkbox" id="feeConsent" checked />
                 <span>I understand and agree upfront per MCL 55.285 that statutory notarial fees ($10 max/act) and separate agreed mobile travel / facilitation / courier fees apply prior to dispatch.</span>
               </label>
+            </div>
+
+            <div class="form-group full">
+              <button type="submit" class="btn btn-dark" style="width:100%;">Submit Online Dispatch Request →</button>
             </div>
           </div>
         </form>
@@ -293,7 +382,7 @@
 
           <div class="dispatch-actions">
             <a id="smsDispatchBtn" href="sms:+12489961874" class="btn btn-gold">Text This Quote &amp; Book Now →</a>
-            <a id="emailDispatchBtn" href="mailto:swornseal@gmail.com" class="btn btn-outline-light">Email Dispatch Request</a>
+            <a id="emailDispatchBtn" href="mailto:swornseal@gmail.com" class="btn btn-outline-light">Open in Your Email App</a>
             <button type="button" id="copyQuoteBtn" class="btn btn-outline-light">Copy Quote Details</button>
           </div>
           <div id="consentErr" class="error-msg">Please check the upfront MCL 55.285 fee agreement box before sending.</div>
@@ -303,48 +392,49 @@
     </div>
   </section>
 
-  <!-- Contractor Retainer Plans -->
-  <section id="contractors" class="section section-dark">
+  <!-- 4-County Service Coverage -->
+  <section class="section section-muted">
     <div class="container">
       <div class="section-header">
-        <div class="section-kicker">SwornSeal Build • For Metro Detroit Contractors &amp; Title</div>
-        <h2>Monthly Draw &amp; Lien-Waiver Retainers</h2>
-        <p>Keep your projects funded on schedule without pulling a superintendent off the job to hunt down a bank notary.</p>
+        <div class="section-kicker">Local Metro Detroit Dispatch Coverage</div>
+        <h2>Positioned at Southfield Rd &amp; I-696</h2>
+        <p>Rapid highway access across four counties so your signing stays on schedule.</p>
       </div>
-
-      <div class="retainer-grid">
-        <div class="tier-card">
-          <h3>Pay-As-You-Go Dispatch</h3>
-          <div class="tier-price">$10/act + $75</div>
-          <ul>
-            <li>On-demand jobsite or Southfield office signing</li>
-            <li>Sworn Statements &amp; Unconditional Lien Waivers</li>
-            <li>PDF scanbacks emailed to title/lender immediately</li>
-            <li>No monthly commitment</li>
-          </ul>
+      <div class="county-grid">
+        <div class="county-card">
+          <h4>Oakland County ($55 Travel)</h4>
+          <p>Southfield, Royal Oak, Troy, Birmingham, Bloomfield Hills, West Bloomfield, Farmington Hills, Novi, Oak Park &amp; Rochester Hills.</p>
         </div>
-
-        <div class="tier-card highlight">
-          <h3>Priority Builder Retainer</h3>
-          <div class="tier-price">$299 / month</div>
-          <ul>
-            <li>Up to 5 scheduled mobile trips/mo (Tri-County)</li>
-            <li>Covers up to 15 notarial acts ($10/act allocated)</li>
-            <li>Guaranteed same-day Friday bank draw priority</li>
-            <li>Direct dispatch line + monthly consolidated invoice</li>
-          </ul>
+        <div class="county-card">
+          <h4>Wayne County ($65 Travel)</h4>
+          <p>Detroit Downtown &amp; Midtown, Redford, Livonia, Dearborn, Dearborn Heights, Canton, Plymouth, Westland &amp; DTW Airport.</p>
         </div>
-
-        <div class="tier-card">
-          <h3>Title &amp; Law Firm Partner</h3>
-          <div class="tier-price">Custom / Per-File</div>
-          <ul>
-            <li>HELOCs, Cash Closings, Seller Docs &amp; Estate Signings</li>
-            <li>Hospital bedside &amp; homebound client visits</li>
-            <li>Lansing Apostille concierge batch pricing</li>
-            <li>Dual-tray laser printing &amp; overnight drop-off</li>
-          </ul>
+        <div class="county-card">
+          <h4>Macomb County ($75 Travel)</h4>
+          <p>Warren, Sterling Heights, Clinton Township, Shelby Township, Macomb, St. Clair Shores, Fraser &amp; Roseville.</p>
         </div>
+        <div class="county-card">
+          <h4>Washtenaw County ($85 Travel)</h4>
+          <p>Ann Arbor, Ypsilanti, Pittsfield Township, Saline, Michigan Medicine campus &amp; regional title/closing hubs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contractor Spotlight -->
+  <section class="section section-dark">
+    <div class="container editorial-split">
+      <div>
+        <div class="section-kicker">SwornSeal Build • Contractor Spotlight</div>
+        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:2rem;margin-bottom:12px;">Built for Contractors Racing Friday Title Draw Cutoffs</h2>
+        <p style="color:#b6c4dc;margin-bottom:18px;">One un-notarized Sworn Statement or Unconditional Lien Waiver freezes draw funding all weekend. Keep SwornSeal on speed dial for jobsite dispatch or lock in our <strong>$299/mo Priority Builder Retainer</strong> covering up to 5 Tri-County dispatches per month.</p>
+        <div class="hero-actions">
+          <a href="contractors.html" class="btn btn-gold">View Builder Retainer Plans →</a>
+          <a href="credentials.html" class="btn btn-outline-light">See Compliance &amp; Fee Table</a>
+        </div>
+      </div>
+      <div class="editorial-img">
+        <img src="./assets/contractor-draw.png" alt="Commercial construction blueprints and legal draw folders prepared for mobile notarization" loading="lazy" />
       </div>
     </div>
   </section>
@@ -359,38 +449,49 @@
 
       <div class="faq-grid">
         <div class="faq-item">
-          <h4>Can you notarize at Oakland &amp; Macomb locations even though your commission says Wayne County?</h4>
-          <p>Yes. Every Michigan notary holds statewide authority across all 83 Michigan counties. When performing acts outside Wayne County, our stamp and certificate properly record "Acting in the County of Oakland" (or Macomb / Washtenaw) per MCL 55.287.</p>
+          <h4>Can you notarize in Oakland, Macomb &amp; Washtenaw even though your commission says Wayne County?</h4>
+          <p>Yes. Every Michigan notary holds statewide jurisdiction across all 83 Michigan counties. When notarizing outside Wayne County, our stamp and certificate record "Acting in the County of Oakland" (or Macomb / Washtenaw) per MCL 55.287.</p>
         </div>
         <div class="faq-item">
-          <h4>What ID do signers need to bring?</h4>
-          <p>A valid, unexpired government-issued photo ID with signature (Michigan Driver's License, State ID, U.S. Passport, or Military ID). Every signer must appear in person (or live on an approved RON platform) and be alert and willing to sign.</p>
+          <h4>What identification does every signer need?</h4>
+          <p>An unexpired, government-issued photo ID bearing the signer's signature (Michigan Driver's License, Michigan State ID, U.S. Passport, or Military ID). Every signer must appear alert and willing to sign.</p>
         </div>
         <div class="faq-item">
-          <h4>How do Hospital &amp; Nursing Home signings work?</h4>
-          <p>We coordinate directly with family members, social workers, or nurses at Corewell, Ascension Providence, Henry Ford, and DMC. Remember: hospital staff often cannot act as witnesses, so request our impartial witness add-on if your POA or will requires one or two witnesses.</p>
+          <h4>What if a hospital patient doesn't have witnesses?</h4>
+          <p>Hospital nurses and staff are typically prohibited from witnessing legal instruments. Add our optional Impartial Witness (+$35/witness requested) when booking so your Healthcare POA or Will executes on the first visit.</p>
         </div>
         <div class="faq-item">
-          <h4>How fast can I pay?</h4>
-          <p>Simple &amp; instant: Stripe Payment Link, Zelle, Apple Pay, company check (for retainer partners), or cash upon completion — with an itemized receipt provided for business/legal reimbursement.</p>
+          <h4>What forms of payment do you accept?</h4>
+          <p>Card / Stripe Payment Link, Zelle, Apple Pay, company check (for approved B2B retainers), or cash on site — always accompanied by an itemized Michigan-compliant receipt separating statutory act fees from travel/facilitation fees.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer & Mandatory Michigan Statutory Notices -->
+  <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-cols">
         <div>
-          <strong style="color:#ffffff;font-size:1.05rem;">SwornSeal</strong> — Independent Michigan Notary &amp; Signing Dispatch<br />
+          <strong style="color:#ffffff;font-size:1.08rem;">SwornSeal</strong> — Independent Michigan Notary &amp; Signing Dispatch<br />
           <span data-cfg="OFFICE_ADDRESS">29610 Southfield Rd, Suite 101, Southfield, MI 48076</span> (Walk-ins by appointment)<br />
-          Phone / SMS: <a href="tel:+12489961874" data-tel-link style="color:#E6BF70;" data-cfg="PHONE_DISPLAY">(248) 996-1874</a> &nbsp;|&nbsp;
-          Email: <a href="mailto:swornseal@gmail.com" data-email-link style="color:#E6BF70;" data-cfg="CONTACT_EMAIL">swornseal@gmail.com</a>
+          Phone / SMS: <a href="tel:+12489961874" data-tel-link style="color:#EBC679;" data-cfg="PHONE_DISPLAY">(248) 996-1874</a><br />
+          Email: <a href="mailto:swornseal@gmail.com" data-email-link style="color:#EBC679;" data-cfg="CONTACT_EMAIL">swornseal@gmail.com</a>
+        </div>
+        <div>
+          <h4>Divisions &amp; Compliance</h4>
+          <ul class="footer-links">
+            <li><a href="contractors.html">SwornSeal Build (Contractors)</a></li>
+            <li><a href="closings.html">SwornSeal Closings (Title &amp; RON)</a></li>
+            <li><a href="apostille.html">SwornSeal Apostille Express</a></li>
+            <li><a href="emergency.html">SwornSeal 24/7 (Hospitals)</a></li>
+            <li><a href="credentials.html">Credentials &amp; Fee Schedule</a></li>
+            <li><a href="privacy.html">Privacy Policy &amp; Terms</a></li>
+          </ul>
         </div>
         <div class="legal-box">
-          <strong style="color:#E6BF70;">Required Michigan Statutory Notice (MCL 55.291 &amp; MCL 55.285):</strong><br />
-          "I am not an attorney licensed to practice law in Michigan and may not give legal advice or accept fees for legal advice." SwornSeal is not a law firm and does not draft legal documents or provide immigration/estate counsel. Statutory notarial acts are strictly capped at $10.00 per act under Michigan law; separate travel, after-hours, printing, and courier fees are disclosed and agreed prior to service.
+          <strong style="color:#EBC679;">Michigan Statutory Disclosure (MCL 55.291 &amp; MCL 55.285):</strong><br />
+          "I am not an attorney licensed to practice law in Michigan and may not give legal advice or accept fees for legal advice." SwornSeal is not a law firm and does not draft legal documents or provide legal counsel. Statutory notarial fees are capped at $10.00 per act; separate mobile travel, after-hours, witness, printing, and courier fees are disclosed and agreed prior to dispatch.
         </div>
       </div>
       <div>© 2026 SwornSeal Michigan Dispatch. All Rights Reserved.</div>
