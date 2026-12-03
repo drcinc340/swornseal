@@ -1,0 +1,6 @@
+*.log
+*profile*/
+*secret*
+*password*
+*_preview.png
+.env
